@@ -51,6 +51,7 @@ Open source tools link to their code, either from the name or from *source*.
 ## Conversion and metadata
 
 - [BookMend](https://gvdb.dev/apps/bookmend/) - Open-source command-line tool and Swift library for the Mac. It finds and mends damaged audiobook files (M4B, M4A, MP3). Licence Apache 2.0 ([source](https://github.com/gvdb-dev/bookmend)).
+- [epubmend](https://github.com/gvdb-dev/epubmend) - Open-source CLI and Swift library for the Mac. It finds and mends faults in EPUB books, one at a time or a whole folder.
 - [goodreads-csv-cleaner](https://github.com/deus42/goodreads-csv-cleaner) - Command-line tool that turns a Goodreads library export into clean CSV or JSON, with plain ISBNs and ISO dates.
 - [Kepubify](https://pgaskin.net/kepubify/) - Fast command-line utility that converts standard EPUB files into Kobo's native KEPUB format ([source](https://github.com/pgaskin/kepubify)).
 - [m4b-tool](https://github.com/sandreas/m4b-tool) - Command-line utility for merging, splitting, and embedding chapter metadata into M4B audiobook files.
@@ -97,4 +98,4 @@ Suggestions are welcome, by pull request or by issue. The [contribution guidelin
 
 ## Footnotes
 
-The maintainer of this list also makes VoxCarrel, Gleeman and BookMend. They are held to the same rules as every other entry.
+The maintainer of this list also makes VoxCarrel, Gleeman, BookMend and epubmend. They are held to the same rules as every other entry.
