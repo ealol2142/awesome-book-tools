@@ -41,6 +41,7 @@ Open source tools link to their code, either from the name or from *source*.
 - [KOReader](https://koreader.rocks) - Open-source document viewer optimized for E-Ink devices like Kindle and Kobo ([source](https://github.com/koreader/koreader)).
 - [Readest](https://readest.com) - Open-source ebook reader featuring split-screen reading, deep customization, and cloud sync ([source](https://github.com/readest/readest)).
 - [Thorium Reader](https://thorium.edrlab.org) - Accessibility-focused desktop application for reading EPUBs, PDFs, and audiobooks ([source](https://github.com/edrlab/thorium-reader)).
+- [Verso](https://verso-reader.app) - Open-source reader for Kindle, Kobo and Android. The Android app also plays audiobooks and EPUBs with narration inside ([source](https://github.com/ShaderCompilation/Verso)).
 
 ## Audiobook players
 
