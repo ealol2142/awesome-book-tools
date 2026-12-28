@@ -77,8 +77,12 @@ Open source tools link to their code, either from the name or from *source*.
 
 ## DRM-free ebook stores
 
+- [Baen](https://www.baen.com) - Science fiction and fantasy publisher that sells its ebooks DRM-free, worldwide, in EPUB and other formats.
+- [J-Novel Club](https://j-novel.club) - Publisher of Japanese light novels and manga in English. Ebooks bought on its site are DRM-free EPUBs.
 - [Leanpub](https://leanpub.com) - Online storefront specializing in in-progress and DRM-free technical, programming, and business ebooks.
+- [No Starch Press](https://nostarch.com) - Publisher of programming and technology books, with DRM-free ebooks, most in PDF, EPUB and MOBI.
 - [Smashwords](https://www.smashwords.com) - Major independent ebook retailer and distributor offering thousands of DRM-free indie titles.
+- [StoryBundle](https://storybundle.com) - Limited-time bundles of independent ebooks, all DRM-free EPUBs.
 - [Weightless Books](https://weightlessbooks.com) - Independent online bookstore focused on DRM-free science fiction, fantasy, and speculative fiction ebooks and magazines.
 
 ## DRM-free audiobook stores
