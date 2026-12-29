@@ -52,6 +52,7 @@ Open source tools link to their code, either from the name or from *source*.
 
 ## Conversion and metadata
 
+- [AudioSmith](https://actnow.dev/audiosmith) - Mac app for Apple silicon that reads your EPUB, DOCX or text files into M4B audiobooks with chapters, using local voice models ([source](https://github.com/hehehai/AudioSmith)).
 - [BookMend](https://gvdb.dev/apps/bookmend/) - Open-source command-line tool and Swift library for the Mac. It finds and mends damaged audiobook files (M4B, M4A, MP3). Licence Apache 2.0 ([source](https://github.com/gvdb-dev/bookmend)).
 - [epubmend](https://github.com/gvdb-dev/epubmend) - Open-source CLI and Swift library for the Mac. It finds and mends faults in EPUB books, one at a time or a whole folder.
 - [goodreads-csv-cleaner](https://github.com/deus42/goodreads-csv-cleaner) - Command-line tool that turns a Goodreads library export into clean CSV or JSON, with plain ISBNs and ISO dates.
