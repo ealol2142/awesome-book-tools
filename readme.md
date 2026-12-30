@@ -29,6 +29,7 @@ Open source tools link to their code, either from the name or from *source*.
 - [Audiobookshelf](https://www.audiobookshelf.org) - Self-hosted server for streaming and tracking audiobooks and podcasts across web and mobile apps ([source](https://github.com/audiobookshelf/audiobookshelf)).
 - [Calibre-Web](https://github.com/janeczku/calibre-web) - Web-based interface for browsing, reading, and downloading ebooks directly from an existing Calibre database.
 - [Calibre-Web Automated](https://calibre-web-automated.org) - Self-hosted library that imports, converts and tidies ebooks for you, and syncs progress and highlights with Kobo, KOReader and Readest ([source](https://github.com/crocodilestick/Calibre-Web-Automated)).
+- [Chaptarr](https://github.com/Chaptarr/chaptarr) - A free, open-source, self-hosted automation tool for audiobook and eBook libraries ([source](https://github.com/Chaptarr/chaptarr)).
 - [Issued](https://useissued.com) - Self-hosted comic library server that lets you read comics in a browser or via OPDS while preserving your existing folder structure ([source](https://github.com/metalogico/issued)).
 - [Kavita](https://www.kavitareader.com) - Self-hosted digital library server built for reading manga, comics, and ebooks in a browser ([source](https://github.com/Kareadita/Kavita)).
 - [Komga](https://komga.org) - Self-hosted media server for organizing and streaming comic book, manga, and graphic novel archives ([source](https://github.com/gotson/komga)).
