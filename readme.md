@@ -73,6 +73,7 @@ Open source tools link to their code, either from the name or from *source*.
 - [AllCheck](https://allcheck.app/) - Closed-source free web app for logging the books you read alongside films, TV and games, with Goodreads CSV import and JSON export.
 - [BookLogr](https://booklogr.app) - Self-hosted, open-source web app for tracking your reading progress and personal book collection ([source](https://github.com/Mozzo1000/booklogr)).
 - [Openreads](https://github.com/mateusz-bak/openreads) - Privacy-friendly, open-source mobile app for logging books, tracking reading stats, and managing reading lists.
+- [Portolan](https://wesleysmyth.github.io/portolan.koplugin/) - Draws the books you read in a year as an old sea chart, in the browser, from a Goodreads, StoryGraph, Kindle, Kobo or KOReader file ([source](https://github.com/wesleysmyth/portolan.koplugin)).
 
 ## AI Skills and apps
 
