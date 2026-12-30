@@ -36,6 +36,7 @@ Open source tools link to their code, either from the name or from *source*.
 ## Reading apps
 
 - [Book Conqueror](https://bookconqueror.com) - Closed-source Mac app for reading PDF books, with free highlight export to Markdown, Obsidian, Logseq, and Readwise.
+- [CrossPoint](https://crosspointreader.com) - Open-source firmware for small e-readers such as the Xteink X4, with EPUB reading, highlights and book downloads over Wi-Fi ([source](https://github.com/crosspoint-reader/crosspoint-reader)).
 - [Foliate](https://github.com/johnfactotum/foliate) - Open-source GTK4 e-book reader, it renders EPUB, MOBI, AZW3, CBZ, and PDF files ([source](https://github.com/johnfactotum/foliate)).
 - [KanaPanel](https://kanapanel.com) - Browser-based manga reader for people with low vision. It uses AI to rewrite the words in PDFs and images as large, spaced kana ([source](https://github.com/elgansayer/KanaPanel)).
 - [Kerno](https://readkerno.com) - Browser-based offline reader for DRM-free EPUB, PDF, FB2, MOBI, and CBZ files with highlights, notes, search, and read aloud. Books never leave your device.
